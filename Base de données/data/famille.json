@@ -1,0 +1,22 @@
+[
+{"id":"AA","libelle":"Antalgiques en association"},
+{"id":"AAA","libelle":"Antalgiques antipyrétiques en association"},
+{"id":"AAC","libelle":"Antidépresseur d'action centrale"},
+{"id":"AAH","libelle":"Antivertigineux antihistaminique H1"},
+{"id":"ABA","libelle":"Antibiotique antituberculeux"},
+{"id":"ABC","libelle":"Antibiotique antiacnéique local"},
+{"id":"ABP","libelle":"Antibiotique de la famille des béta-lactamines (pénicilline A)"},
+{"id":"AFC","libelle":"Antibiotique de la famille des cyclines"},
+{"id":"AFM","libelle":"Antibiotique de la famille des macrolides"},
+{"id":"AH","libelle":"Antihistaminique H1 local"},
+{"id":"AIM","libelle":"Antidépresseur imipraminique (tricyclique)"},
+{"id":"AIN","libelle":"Antidépresseur inhibiteur sélectif de la recapture de la sérotonine"},
+{"id":"ALO","libelle":"Antibiotique local (ORL)"},
+{"id":"ANS","libelle":"Antidépresseur IMAO non sélectif"},
+{"id":"AO","libelle":"Antibiotique ophtalmique"},
+{"id":"AP","libelle":"Antipsychotique normothymique"},
+{"id":"AUM","libelle":"Antibiotique urinaire minute"},
+{"id":"CRT","libelle":"Corticoïde, antibiotique et antifongique à  usage local"},
+{"id":"HYP","libelle":"Hypnotique antihistaminique"},
+{"id":"PSA","libelle":"Psychostimulant, antiasthénique"}
+]

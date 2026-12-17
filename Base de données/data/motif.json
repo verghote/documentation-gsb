@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "libelle": "Visite périodique"
+  },
+  {
+    "id": "2",
+    "libelle": "Actualisation des produits"
+  },
+  {
+    "id": "3",
+    "libelle": "Baisse activité"
+  },
+  {
+    "id": "4",
+    "libelle": "Sollicitation praticien"
+  },
+  {
+    "id": "5",
+    "libelle": "Autre"
+  }
+]

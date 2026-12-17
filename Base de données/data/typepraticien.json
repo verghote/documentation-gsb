@@ -1,0 +1,7 @@
+[
+{"id":"MH","libelle":"Médecin Hospitalier","lieu":"Hôpital ou clinique"},
+{"id":"MV","libelle":"Médecine de Ville","lieu":"Cabinet"},
+{"id":"PH","libelle":"Pharmacien Hospitalier","lieu":"Hôpital ou clinique"},
+{"id":"PO","libelle":"Pharmacien Officine","lieu":"Pharmacie"},
+{"id":"PS","libelle":"Personnel de santé","lieu":"Centre paramédical"}
+]
